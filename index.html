@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Padaria Pão Quente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🍞 Padaria Pão Quente</h1>
+
+    <div class="produtos">
+        <div class="produto">
+            <h3>Pão Francês</h3>
+            <p>R$ 1,00</p>
+        </div>
+
+        <div class="produto">
+            <h3>Bolo de Chocolate</h3>
+            <p>R$ 25,00</p>
+        </div>
+
+        <div class="produto">
+            <h3>Sonho</h3>
+            <p>R$ 5,00</p>
+        </div>
+    </div>
+
+    <h2>Fazer Encomenda</h2>
+
+    <form id="formulario">
+        <input type="text" id="nome" placeholder="Seu nome" required>
+
+        <select id="produto">
+            <option>Pão Francês</option>    
+            <option>Bolo de Chocolate</option>
+            <option>Sonho</option>
+        </select>
+
+        <input type="date" id="data" required>
+
+        <button type="submit">Enviar Encomenda</button>
+    </form>
+
+    <div id="resultado"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
