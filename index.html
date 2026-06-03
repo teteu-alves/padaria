@@ -2,49 +2,97 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Padaria Pão Quente</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
+        <h1>🍞 Padaria Pão Quente</h1>
+        <p>Pães quentinhos, bolos deliciosos, sonhos irresistíveis!</p>
+    </header>
 
-    <h1>🍞 Padaria Pão Quente</h1>
+    <main>
+        <section class="menu-section">
+            <h2>Nossos Produtos</h2>
+            <div class="produtos" role="list">
+                <div class="produto" role="listitem">
+                    <h3>Pão Francês</h3>
+                    <p class="preco">R$ 1,00</p>
+                    <button class="btn-adicionar" data-produto="Pão Francês" data-preco="1.00" aria-label="Adicionar Pão Francês ao carrinho">
+                        Adicionar
+                    </button>
+                </div>
 
-    <div class="produtos">
-        <div class="produto">
-            <h3>Pão Francês</h3>
-            <p>R$ 1,00</p>
-        </div>
+                <div class="produto" role="listitem">
+                    <h3>Bolo de Chocolate</h3>
+                    <p class="preco">R$ 25,00</p>
+                    <button class="btn-adicionar" data-produto="Bolo de Chocolate" data-preco="25.00" aria-label="Adicionar Bolo de Chocolate ao carrinho">
+                        Adicionar
+                    </button>
+                </div>
 
-        <div class="produto">
-            <h3>Bolo de Chocolate</h3>
-            <p>R$ 25,00</p>
-        </div>
+                <div class="produto" role="listitem">
+                    <h3>Sonho</h3>
+                    <p class="preco">R$ 5,00</p>
+                    <button class="btn-adicionar" data-produto="Sonho" data-preco="5.00" aria-label="Adicionar Sonho ao carrinho">
+                        Adicionar
+                    </button>
+                </div>
+            </div>
+        </section>
 
-        <div class="produto">
-            <h3>Sonho</h3>
-            <p>R$ 5,00</p>
-        </div>
-    </div>
+        <section class="carrinho-section">
+            <h2>🛒 Seu Carrinho</h2>
+            <div id="carrinho" class="carrinho-vazio">
+                <p class="mensagem-vazia">Nenhum produto no carrinho</p>
+            </div>
+            <div id="carrinho-items" class="carrinho-items"></div>
+            <div class="carrinho-total" id="carrinho-total" style="display:none;">
+                <p><strong>Total: <span id="total-valor">R$ 0,00</span></strong></p>
+            </div>
+        </section>
 
-    <h2>Fazer Encomenda</h2>
+        <section class="encomenda-section">
+            <h2>📋 Confirmar Encomenda</h2>
+            <form id="formulario" aria-label="Formulário de encomenda">
+                <div class="form-group">
+                    <label for="nome">Nome completo *</label>
+                    <input type="text" id="nome" placeholder="Seu nome" required aria-required="true">
+                </div>
 
-    <form id="formulario">
-        <input type="text" id="nome" placeholder="Seu nome" required>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" placeholder="seu@email.com" required aria-required="true">
+                </div>
 
-        <select id="produto">
-            <option>Pão Francês</option>    
-            <option>Bolo de Chocolate</option>
-            <option>Sonho</option>
-        </select>
+                <div class="form-group">
+                    <label for="telefone">Telefone *</label>
+                    <input type="tel" id="telefone" placeholder="(11) 99999-9999" required aria-required="true">
+                </div>
 
-        <input type="date" id="data" required>
+                <div class="form-group">
+                    <label for="data">Data da Encomenda *</label>
+                    <input type="date" id="data" required aria-required="true">
+                </div>
 
-        <button type="submit">Enviar Encomenda</button>
-    </form>
+                <div class="form-group">
+                    <label for="observacoes">Observações</label>
+                    <textarea id="observacoes" placeholder="Alguma observação especial?" rows="3"></textarea>
+                </div>
 
-    <div id="resultado"></div>
+                <button type="submit" class="btn-enviar">Confirmar Encomenda</button>
+                <button type="reset" class="btn-limpar">Limpar Formulário</button>
+            </form>
+        </section>
+
+        <div id="resultado" class="resultado-mensagem" role="status" aria-live="polite"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Padaria Pão Quente. Todos os direitos reservados.</p>
+    </footer>
 
     <script src="script.js"></script>
-
 </body>
 </html>
