@@ -8,13 +8,57 @@
 </head>
 <body>
     <header>
-        <h1>🍞 Padaria Pão Quente</h1>
-        <p>Pães quentinhos, bolos deliciosos, sonhos irresistíveis!</p>
+        <nav class="topo">
+            <div class="brand">
+                <span>Padaria</span> Pão Quente
+            </div>
+            <div class="topo-links">
+                <a href="#produtos">Produtos</a>
+                <a href="#carrinho-section">Carrinho</a>
+                <a href="#encomenda">Encomenda</a>
+            </div>
+            <a href="#encomenda" class="btn-cta">Encomende Agora</a>
+        </nav>
+
+        <div class="hero">
+            <div class="hero-text">
+                <span class="badge">Artesanal & Local</span>
+                <h1>O sabor da padaria de rua com toque premium.</h1>
+                <p>Desde pães crocantes até bolos recheados, entregamos carinho em cada fornada. Faça sua encomenda e receba produtos fresquinhos direto na sua casa.</p>
+                <div class="hero-actions">
+                    <a href="#produtos" class="btn-cta">Ver cardápio</a>
+                    <a href="#encomenda" class="btn-secondary">Confirmar pedido</a>
+                </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="hero-banner">
+                    <p>Frete grátis para pedidos acima de R$ 50</p>
+                </div>
+            </div>
+        </div>
     </header>
 
     <main>
-        <section class="menu-section">
-            <h2>Nossos Produtos</h2>
+        <section class="destaques">
+            <div class="feature-card">
+                <strong>Entrega expressa</strong>
+                <p>Seu pedido pronto e entregue com agilidade para você aproveitar quentinho.</p>
+            </div>
+            <div class="feature-card">
+                <strong>Receitas exclusivas</strong>
+                <p>Pães e bolos preparados com receitas tradicionais e ingredientes selecionados.</p>
+            </div>
+            <div class="feature-card">
+                <strong>Atendimento VIP</strong>
+                <p>Suporte rápido e atendimento dedicado para sua encomenda ficar impecável.</p>
+            </div>
+        </section>
+
+        <section class="menu-section" id="produtos">
+            <div class="section-header">
+                <h2>Nossos Produtos</h2>
+                <p>Selecione seus favoritos e monte seu carrinho com facilidade.</p>
+            </div>
             <div class="produtos" role="list">
                 <div class="produto" role="listitem">
                     <h3>Pão Francês</h3>
@@ -42,8 +86,11 @@
             </div>
         </section>
 
-        <section class="carrinho-section">
-            <h2>🛒 Seu Carrinho</h2>
+        <section class="carrinho-section" id="carrinho-section">
+            <div class="section-header">
+                <h2>🛒 Seu Carrinho</h2>
+                <p>Acompanhe os itens adicionados e ajuste quantidades com facilidade.</p>
+            </div>
             <div id="carrinho" class="carrinho-vazio">
                 <p class="mensagem-vazia">Nenhum produto no carrinho</p>
             </div>
@@ -53,8 +100,11 @@
             </div>
         </section>
 
-        <section class="encomenda-section">
-            <h2>📋 Confirmar Encomenda</h2>
+        <section class="encomenda-section" id="encomenda">
+            <div class="section-header">
+                <h2>📋 Confirmar Encomenda</h2>
+                <p>Preencha seus dados e finalize sua compra com total segurança.</p>
+            </div>
             <form id="formulario" aria-label="Formulário de encomenda">
                 <div class="form-group">
                     <label for="nome">Nome completo *</label>
@@ -90,7 +140,10 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 Padaria Pão Quente. Todos os direitos reservados.</p>
+        <div class="footer-content">
+            <p>&copy; 2026 Padaria Pão Quente. Todos os direitos reservados.</p>
+            <p>Atendimento: (11) 99999-9999 | contato@paoquente.com.br</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>
